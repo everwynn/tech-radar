@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T11:10:23.597Z",
+  "updatedAt": "2026-12-02T17:48:54.735Z",
   "sources": {
     "endoflife": "ok",
     "npm": "ok",
@@ -11,12 +11,12 @@
       "name": "Node.js",
       "group": "runtime",
       "homepage": "https://nodejs.org",
-      "latest": "26.13.1",
-      "latestLts": "26.13.1",
+      "latest": "26.14.0",
+      "latestLts": "26.14.0",
       "cycles": [
         {
           "cycle": "26",
-          "latest": "26.13.1",
+          "latest": "26.14.0",
           "releaseDate": "2026-05-05",
           "eol": "2029-04-30",
           "support": "2027-10-27",
@@ -32,7 +32,7 @@
         },
         {
           "cycle": "24",
-          "latest": "24.22.3",
+          "latest": "24.23.0",
           "releaseDate": "2025-05-06",
           "eol": "2028-04-30",
           "support": "2026-10-20",
@@ -1190,10 +1190,11 @@
       "name": "Astro",
       "group": "framework",
       "homepage": "https://astro.build",
-      "latest": "7.4.13",
+      "latest": "7.4.14",
       "latestLts": null,
       "cycles": [],
       "versions": [
+        "7.4.14",
         "7.4.13",
         "7.4.12",
         "7.4.11",
@@ -2535,10 +2536,11 @@
       "name": "Vite",
       "group": "frontend",
       "homepage": "https://vite.dev",
-      "latest": "8.4.0",
+      "latest": "8.4.1",
       "latestLts": null,
       "cycles": [],
       "versions": [
+        "8.4.1",
         "8.4.0",
         "8.3.8",
         "8.3.7",
