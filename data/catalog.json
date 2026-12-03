@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T17:48:54.735Z",
+  "updatedAt": "2026-12-03T21:47:16.765Z",
   "sources": {
     "endoflife": "ok",
     "npm": "ok",
@@ -355,12 +355,12 @@
       "name": "Apache Tomcat",
       "group": "runtime",
       "homepage": "https://tomcat.apache.org",
-      "latest": "11.0.29",
+      "latest": "11.0.30",
       "latestLts": null,
       "cycles": [
         {
           "cycle": "11.0",
-          "latest": "11.0.29",
+          "latest": "11.0.30",
           "releaseDate": "2024-10-03",
           "eol": false,
           "support": null,
@@ -712,12 +712,12 @@
       "name": "Vue",
       "group": "framework",
       "homepage": "https://vuejs.org",
-      "latest": "3.5.46",
+      "latest": "3.5.47",
       "latestLts": null,
       "cycles": [
         {
           "cycle": "3.5",
-          "latest": "3.5.46",
+          "latest": "3.5.47",
           "releaseDate": "2024-09-03",
           "eol": false,
           "support": true,
@@ -837,6 +837,7 @@
         }
       ],
       "versions": [
+        "3.5.47",
         "3.5.46",
         "3.5.45",
         "3.5.44",
