@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T21:47:16.765Z",
+  "updatedAt": "2026-12-05T03:48:07.954Z",
   "sources": {
     "endoflife": "ok",
     "npm": "ok",
@@ -368,7 +368,7 @@
         },
         {
           "cycle": "10.1",
-          "latest": "10.1.62",
+          "latest": "10.1.63",
           "releaseDate": "2022-09-23",
           "eol": false,
           "support": null,
@@ -384,7 +384,7 @@
         },
         {
           "cycle": "9.0",
-          "latest": "9.0.124",
+          "latest": "9.0.125",
           "releaseDate": "2017-09-27",
           "eol": "2027-03-31",
           "support": null,
@@ -3197,12 +3197,12 @@
       "name": "Redis",
       "group": "data",
       "homepage": "https://redis.io",
-      "latest": "8.12.0",
+      "latest": "8.12.1",
       "latestLts": null,
       "cycles": [
         {
           "cycle": "8.12",
-          "latest": "8.12.0",
+          "latest": "8.12.1",
           "releaseDate": "2026-11-22",
           "eol": false,
           "support": true,
@@ -3210,7 +3210,7 @@
         },
         {
           "cycle": "8.10",
-          "latest": "8.10.3",
+          "latest": "8.10.4",
           "releaseDate": "2026-07-29",
           "eol": false,
           "support": "2026-11-22",
@@ -3218,7 +3218,7 @@
         },
         {
           "cycle": "8.8",
-          "latest": "8.8.4",
+          "latest": "8.8.5",
           "releaseDate": "2026-05-25",
           "eol": "2027-01-29",
           "support": "2026-07-29",
@@ -3226,7 +3226,7 @@
         },
         {
           "cycle": "8.6",
-          "latest": "8.6.8",
+          "latest": "8.6.9",
           "releaseDate": "2026-02-11",
           "eol": "2026-11-25",
           "support": "2026-05-25",
@@ -3234,7 +3234,7 @@
         },
         {
           "cycle": "8.4",
-          "latest": "8.4.8",
+          "latest": "8.4.9",
           "releaseDate": "2025-11-18",
           "eol": "2026-08-10",
           "support": "2026-02-11",
@@ -3242,7 +3242,7 @@
         },
         {
           "cycle": "8.2",
-          "latest": "8.2.11",
+          "latest": "8.2.12",
           "releaseDate": "2025-08-04",
           "eol": "2030-09-01",
           "support": "2025-11-18",
