@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T03:48:07.954Z",
+  "updatedAt": "2026-12-09T07:04:50.838Z",
   "sources": {
     "endoflife": "ok",
     "npm": "ok",
@@ -2537,10 +2537,11 @@
       "name": "Vite",
       "group": "frontend",
       "homepage": "https://vite.dev",
-      "latest": "8.4.1",
+      "latest": "8.4.2",
       "latestLts": null,
       "cycles": [],
       "versions": [
+        "8.4.2",
         "8.4.1",
         "8.4.0",
         "8.3.8",
@@ -3197,12 +3198,12 @@
       "name": "Redis",
       "group": "data",
       "homepage": "https://redis.io",
-      "latest": "8.12.1",
+      "latest": "8.12.2",
       "latestLts": null,
       "cycles": [
         {
           "cycle": "8.12",
-          "latest": "8.12.1",
+          "latest": "8.12.2",
           "releaseDate": "2026-11-22",
           "eol": false,
           "support": true,
@@ -3210,7 +3211,7 @@
         },
         {
           "cycle": "8.10",
-          "latest": "8.10.4",
+          "latest": "8.10.5",
           "releaseDate": "2026-07-29",
           "eol": false,
           "support": "2026-11-22",
@@ -3218,7 +3219,7 @@
         },
         {
           "cycle": "8.8",
-          "latest": "8.8.5",
+          "latest": "8.8.6",
           "releaseDate": "2026-05-25",
           "eol": "2027-01-29",
           "support": "2026-07-29",
@@ -3226,7 +3227,7 @@
         },
         {
           "cycle": "8.6",
-          "latest": "8.6.9",
+          "latest": "8.6.10",
           "releaseDate": "2026-02-11",
           "eol": "2026-11-25",
           "support": "2026-05-25",
@@ -3234,7 +3235,7 @@
         },
         {
           "cycle": "8.4",
-          "latest": "8.4.9",
+          "latest": "8.4.10",
           "releaseDate": "2025-11-18",
           "eol": "2026-08-10",
           "support": "2026-02-11",
@@ -3242,7 +3243,7 @@
         },
         {
           "cycle": "8.2",
-          "latest": "8.2.12",
+          "latest": "8.2.13",
           "releaseDate": "2025-08-04",
           "eol": "2030-09-01",
           "support": "2025-11-18",
