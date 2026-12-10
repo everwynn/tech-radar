@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T07:04:50.838Z",
+  "updatedAt": "2026-12-10T10:45:46.326Z",
   "sources": {
     "endoflife": "ok",
     "npm": "ok",
@@ -11,12 +11,12 @@
       "name": "Node.js",
       "group": "runtime",
       "homepage": "https://nodejs.org",
-      "latest": "26.14.0",
-      "latestLts": "26.14.0",
+      "latest": "26.15.0",
+      "latestLts": "26.15.0",
       "cycles": [
         {
           "cycle": "26",
-          "latest": "26.14.0",
+          "latest": "26.15.0",
           "releaseDate": "2026-05-05",
           "eol": "2029-04-30",
           "support": "2027-10-27",
@@ -32,7 +32,7 @@
         },
         {
           "cycle": "24",
-          "latest": "24.23.0",
+          "latest": "24.24.0",
           "releaseDate": "2025-05-06",
           "eol": "2028-04-30",
           "support": "2026-10-20",
@@ -48,7 +48,7 @@
         },
         {
           "cycle": "22",
-          "latest": "22.23.5",
+          "latest": "22.24.0",
           "releaseDate": "2024-04-24",
           "eol": "2027-04-30",
           "support": "2025-10-21",
