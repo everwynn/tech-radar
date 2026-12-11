@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T10:45:46.326Z",
+  "updatedAt": "2026-12-11T11:46:41.620Z",
   "sources": {
     "endoflife": "ok",
     "npm": "ok",
@@ -1191,10 +1191,11 @@
       "name": "Astro",
       "group": "framework",
       "homepage": "https://astro.build",
-      "latest": "7.4.14",
+      "latest": "7.5.0",
       "latestLts": null,
       "cycles": [],
       "versions": [
+        "7.5.0",
         "7.4.14",
         "7.4.13",
         "7.4.12",
@@ -3342,12 +3343,12 @@
       "name": "Apache Maven",
       "group": "tool",
       "homepage": "https://maven.apache.org",
-      "latest": "3.10.2",
+      "latest": "3.10.3",
       "latestLts": null,
       "cycles": [
         {
           "cycle": "3.10",
-          "latest": "3.10.2",
+          "latest": "3.10.3",
           "releaseDate": "2026-09-27",
           "eol": false,
           "support": null,
