@@ -1,11 +1,22 @@
 {
-  "updatedAt": "2026-11-18",
+  "updatedAt": "2026-12-07",
+  "changelog": [
+    { "date": "2026-12-07", "note": "新增 JDK 官方支持表与 pom 依赖片段；5 条 Boot 版本线与 5 个库核对至 2026-12-07" }
+  ],
   "jdkOptions": ["8", "11", "17", "21", "25"],
   "bootLines": [
     {
       "id": "2.7",
       "label": "Spring Boot 2.7",
       "jdkMin": 8,
+      "jdkMax": 21,
+      "jdkSupported": { "8": "ok", "11": "ok", "17": "ok", "21": "ok", "25": "no" },
+      "jdkNote": "2.7.18 官方口径：Java 8–21；最后一条 javax 版本线",
+      "jdkSource": {
+        "label": "2.7.18 系统要求",
+        "url": "https://docs.spring.io/spring-boot/docs/2.7.18/reference/html/getting-started.html#getting-started.system-requirements",
+        "checkedAt": "2026-12-07"
+      },
       "eolCycle": "2.7",
       "note": "最后一条 javax 版本线，2.7.18 为终版"
     },
@@ -13,13 +24,29 @@
       "id": "3.0-3.1",
       "label": "Spring Boot 3.0–3.1",
       "jdkMin": 17,
+      "jdkMax": 21,
+      "jdkSupported": { "8": "no", "11": "no", "17": "ok", "21": "partial", "25": "no" },
+      "jdkNote": "3.1.12 官方口径：Java 17–21；3.1.5 起支持 21，3.1.0 上限 20",
+      "jdkSource": {
+        "label": "3.1.12 系统要求",
+        "url": "https://docs.spring.io/spring-boot/docs/3.1.12/reference/html/getting-started.html#getting-started.system-requirements",
+        "checkedAt": "2026-12-07"
+      },
       "eolCycle": "3.1",
-      "note": "jakarta 起点（Java 17 起）"
+      "note": "jakarta 起点（Java 17 起）；3.1.5 起支持 Java 21"
     },
     {
       "id": "3.2-3.3",
       "label": "Spring Boot 3.2–3.3",
       "jdkMin": 17,
+      "jdkMax": 23,
+      "jdkSupported": { "8": "no", "11": "no", "17": "ok", "21": "ok", "25": "no" },
+      "jdkNote": "3.3.13 官方口径：Java 17–23；3.2 早期上限 21",
+      "jdkSource": {
+        "label": "3.3.13 系统要求",
+        "url": "https://docs.spring.io/spring-boot/3.3/system-requirements.html",
+        "checkedAt": "2026-12-07"
+      },
       "eolCycle": "3.3",
       "note": "Java 17–23（3.3.13 口径）；3.2 起支持虚拟线程"
     },
@@ -27,15 +54,31 @@
       "id": "3.4-3.5",
       "label": "Spring Boot 3.4–3.5",
       "jdkMin": 17,
+      "jdkMax": 25,
+      "jdkSupported": { "8": "no", "11": "no", "17": "ok", "21": "ok", "25": "partial" },
+      "jdkNote": "3.4.13 上限 Java 24；3.5.16 上限 Java 25",
+      "jdkSource": {
+        "label": "3.5.16 系统要求",
+        "url": "https://docs.spring.io/spring-boot/3.5/system-requirements.html",
+        "checkedAt": "2026-12-07"
+      },
       "eolCycle": "3.5",
-      "note": "Java 17–25（3.5 口径），开源支持均已结束"
+      "note": "Java 17–25（3.5.16 口径）；3.4.13 上限 24；开源支持均已结束"
     },
     {
       "id": "4.x",
       "label": "Spring Boot 4.x",
       "jdkMin": 17,
-      "eolCycle": "4.1",
-      "note": "Java 17–27，Spring Framework 7；Jackson 3"
+      "jdkMax": 27,
+      "jdkSupported": { "8": "no", "11": "no", "17": "ok", "21": "ok", "25": "ok" },
+      "jdkNote": "4.2.0 官方口径：Java 17–27；Spring Framework 7.1；Jackson 3",
+      "jdkSource": {
+        "label": "4.2.0 系统要求",
+        "url": "https://docs.spring.io/spring-boot/4.2/system-requirements.html",
+        "checkedAt": "2026-12-07"
+      },
+      "eolCycle": "4.2",
+      "note": "Java 17–27（4.2.0 口径），Spring Framework 7.1；Jackson 3"
     }
   ],
   "libraries": [
@@ -44,15 +87,45 @@
       "name": "MyBatis-Plus",
       "homepage": "https://baomidou.com",
       "sources": [
-        { "label": "官方安装文档", "url": "https://baomidou.com/getting-started/install/", "checkedAt": "2026-11-18" },
-        { "label": "Release Notes", "url": "https://github.com/baomidou/mybatis-plus/releases", "checkedAt": "2026-11-18" }
+        { "label": "官方安装文档", "url": "https://baomidou.com/getting-started/install/", "checkedAt": "2026-12-07" },
+        { "label": "Release Notes", "url": "https://github.com/baomidou/mybatis-plus/releases", "checkedAt": "2026-12-07" }
       ],
       "cells": {
-        "2.7": { "status": "ok", "detail": "com.baomidou:mybatis-plus-boot-starter 3.5.x（javax 系）" },
-        "3.0-3.1": { "status": "ok", "detail": "mybatis-plus-spring-boot3-starter（jakarta 系，替换 javax 版 starter）" },
-        "3.2-3.3": { "status": "ok", "detail": "mybatis-plus-spring-boot3-starter，按官方文档取 3.5.x 最新" },
-        "3.4-3.5": { "status": "partial", "detail": "建议 3.5.9+：早期 3.5.x 与 Boot 3.4 的 mybatis-spring 有版本冲突；3.5.16 起基线升到 Boot 3.5" },
-        "4.x": { "status": "unknown", "detail": "Release Notes（至 3.5.18.1）未提及 Boot 4 适配，升级前查最新版本说明" }
+        "2.7": {
+          "status": "ok",
+          "detail": "mybatis-plus-boot-starter 3.5.18（javax 系）",
+          "deps": [
+            { "groupId": "com.baomidou", "artifactId": "mybatis-plus-boot-starter", "version": "3.5.18" }
+          ]
+        },
+        "3.0-3.1": {
+          "status": "ok",
+          "detail": "mybatis-plus-spring-boot3-starter 3.5.18（jakarta 系，替换 javax 版 starter）",
+          "deps": [
+            { "groupId": "com.baomidou", "artifactId": "mybatis-plus-spring-boot3-starter", "version": "3.5.18" }
+          ]
+        },
+        "3.2-3.3": {
+          "status": "ok",
+          "detail": "mybatis-plus-spring-boot3-starter 3.5.18，按官方文档取 3.5.x 最新",
+          "deps": [
+            { "groupId": "com.baomidou", "artifactId": "mybatis-plus-spring-boot3-starter", "version": "3.5.18" }
+          ]
+        },
+        "3.4-3.5": {
+          "status": "partial",
+          "detail": "建议 3.5.9+：早期 3.5.x 与 Boot 3.4 的 mybatis-spring 有版本冲突；当前 3.5.18 可用",
+          "deps": [
+            { "groupId": "com.baomidou", "artifactId": "mybatis-plus-spring-boot3-starter", "version": "3.5.18" }
+          ]
+        },
+        "4.x": {
+          "status": "ok",
+          "detail": "自 3.5.13 起提供 spring-boot4-starter；当前 3.5.18",
+          "deps": [
+            { "groupId": "com.baomidou", "artifactId": "mybatis-plus-spring-boot4-starter", "version": "3.5.18" }
+          ]
+        }
       }
     },
     {
@@ -60,15 +133,35 @@
       "name": "JJWT",
       "homepage": "https://github.com/jwtk/jjwt",
       "sources": [
-        { "label": "README（版本与模块）", "url": "https://github.com/jwtk/jjwt#installation", "checkedAt": "2026-11-18" },
-        { "label": "Release Notes", "url": "https://github.com/jwtk/jjwt/releases", "checkedAt": "2026-11-18" }
+        { "label": "README（版本与模块）", "url": "https://github.com/jwtk/jjwt#installation", "checkedAt": "2026-12-07" },
+        { "label": "Release Notes", "url": "https://github.com/jwtk/jjwt/releases", "checkedAt": "2026-12-07" }
+      ],
+      "deps": [
+        { "groupId": "io.jsonwebtoken", "artifactId": "jjwt-api", "version": "0.13.0" },
+        { "groupId": "io.jsonwebtoken", "artifactId": "jjwt-impl", "version": "0.13.0", "scope": "runtime" },
+        { "groupId": "io.jsonwebtoken", "artifactId": "jjwt-jackson", "version": "0.13.0", "scope": "runtime" }
       ],
       "cells": {
-        "2.7": { "status": "ok", "detail": "与 Boot 无耦合；显式引 jjwt-api / jjwt-impl / jjwt-jackson 0.13.x（0.12 起 API 断代，0.11 写法不适用）" },
-        "3.0-3.1": { "status": "ok", "detail": "0.13.x 可用；jjwt-jackson 基于 Jackson 2，Boot 3 同为 Jackson 2" },
-        "3.2-3.3": { "status": "ok", "detail": "0.13.x 可用，版本自行显式管理（Boot 不托管 JJWT）" },
-        "3.4-3.5": { "status": "ok", "detail": "0.13.x 可用，与 Boot 托管的 Jackson 2 兼容" },
-        "4.x": { "status": "unknown", "detail": "Boot 4 用 Jackson 3；jjwt-jackson 的 Jackson 2 依赖在 Jackson 3 环境下如何替代未核实，升级前验证或改用 jjwt-gson" }
+        "2.7": {
+          "status": "ok",
+          "detail": "与 Boot 无耦合；显式引 jjwt-api / jjwt-impl / jjwt-jackson 0.13.0（0.12 起 API 断代，0.11 写法不适用）"
+        },
+        "3.0-3.1": {
+          "status": "ok",
+          "detail": "0.13.0 可用；jjwt-jackson 基于 Jackson 2，Boot 3 同为 Jackson 2"
+        },
+        "3.2-3.3": {
+          "status": "ok",
+          "detail": "0.13.0 可用，版本自行显式管理（Boot 不托管 JJWT）"
+        },
+        "3.4-3.5": {
+          "status": "ok",
+          "detail": "0.13.0 可用，与 Boot 托管的 Jackson 2 兼容"
+        },
+        "4.x": {
+          "status": "unknown",
+          "detail": "Boot 4 用 Jackson 3；jjwt-jackson 的 Jackson 2 依赖在 Jackson 3 环境下如何替代未核实，升级前验证或改用 jjwt-gson"
+        }
       }
     },
     {
@@ -76,15 +169,45 @@
       "name": "springdoc-openapi",
       "homepage": "https://springdoc.org",
       "sources": [
-        { "label": "官网（版本线说明）", "url": "https://springdoc.org/", "checkedAt": "2026-11-18" },
-        { "label": "Release Notes", "url": "https://github.com/springdoc/springdoc-openapi/releases", "checkedAt": "2026-11-18" }
+        { "label": "官网（版本线说明）", "url": "https://springdoc.org/", "checkedAt": "2026-12-07" },
+        { "label": "Release Notes", "url": "https://github.com/springdoc/springdoc-openapi/releases", "checkedAt": "2026-12-07" }
       ],
       "cells": {
-        "2.7": { "status": "ok", "detail": "springdoc-openapi-ui 1.7.x（v1 线，仅 Boot 2 / javax）" },
-        "3.0-3.1": { "status": "ok", "detail": "springdoc-openapi-starter-webmvc-ui 2.x（jakarta；按官方兼容表选与 3.1 对应的版本）" },
-        "3.2-3.3": { "status": "ok", "detail": "starter 2.x，官方兼容表按 Boot 小版本给出对应 2.x" },
-        "3.4-3.5": { "status": "ok", "detail": "starter 2.7–2.10（官网标注 v2.10.0 覆盖 Boot 3.x）" },
-        "4.x": { "status": "unknown", "detail": "官网已将 v2 列为旧文档（面向 Boot 3.x）；Boot 4 对应版本未在官方页面核实到，升级前查兼容表" }
+        "2.7": {
+          "status": "ok",
+          "detail": "springdoc-openapi-ui 1.8.0（v1 线终版，仅 Boot 2 / javax）",
+          "deps": [
+            { "groupId": "org.springdoc", "artifactId": "springdoc-openapi-ui", "version": "1.8.0" }
+          ]
+        },
+        "3.0-3.1": {
+          "status": "ok",
+          "detail": "starter-webmvc-ui 2.2.0（jakarta；按官方兼容表，示例版本）",
+          "deps": [
+            { "groupId": "org.springdoc", "artifactId": "springdoc-openapi-starter-webmvc-ui", "version": "2.2.0" }
+          ]
+        },
+        "3.2-3.3": {
+          "status": "ok",
+          "detail": "starter-webmvc-ui 2.6.0（3.3 口径；3.2 可用 2.3–2.5，示例版本）",
+          "deps": [
+            { "groupId": "org.springdoc", "artifactId": "springdoc-openapi-starter-webmvc-ui", "version": "2.6.0" }
+          ]
+        },
+        "3.4-3.5": {
+          "status": "ok",
+          "detail": "starter-webmvc-ui 2.10.1（v2 线最新，示例版本）",
+          "deps": [
+            { "groupId": "org.springdoc", "artifactId": "springdoc-openapi-starter-webmvc-ui", "version": "2.10.1" }
+          ]
+        },
+        "4.x": {
+          "status": "ok",
+          "detail": "starter-webmvc-ui 3.2.x（Boot 4 专用 3.x 线，示例 3.2.0）",
+          "deps": [
+            { "groupId": "org.springdoc", "artifactId": "springdoc-openapi-starter-webmvc-ui", "version": "3.2.0" }
+          ]
+        }
       }
     },
     {
@@ -92,15 +215,37 @@
       "name": "Connector/J",
       "homepage": "https://dev.mysql.com/doc/connector-j/en/",
       "sources": [
-        { "label": "Boot Dependency Versions", "url": "https://docs.spring.io/spring-boot/appendix/dependency-versions/coordinates.html", "checkedAt": "2026-11-18" },
-        { "label": "Connector/J Release Notes", "url": "https://dev.mysql.com/doc/relnotes/connector-j/en/", "checkedAt": "2026-11-18" }
+        {
+          "label": "Boot 4.2 Dependency Versions",
+          "url": "https://docs.spring.io/spring-boot/4.2/appendix/dependency-versions/coordinates.html",
+          "checkedAt": "2026-12-07"
+        },
+        { "label": "Connector/J Release Notes", "url": "https://dev.mysql.com/doc/relnotes/connector-j/en/", "checkedAt": "2026-12-07" }
+      ],
+      "deps": [
+        { "groupId": "com.mysql", "artifactId": "mysql-connector-j", "managed": true, "scope": "runtime" }
       ],
       "cells": {
-        "2.7": { "status": "ok", "detail": "2.7.18 托管 com.mysql:mysql-connector-j 8.0.33（旧坐标 mysql:mysql-connector-java 已弃用）" },
-        "3.0-3.1": { "status": "ok", "detail": "3.1.12 托管 com.mysql:mysql-connector-j 8.0.33" },
-        "3.2-3.3": { "status": "ok", "detail": "3.3.13 托管 8.3.0，无需手写版本号" },
-        "3.4-3.5": { "status": "ok", "detail": "3.5.16 托管 9.7.0，驱动类名与 JDBC URL 参数不变" },
-        "4.x": { "status": "ok", "detail": "4.1.2 托管 9.7.0，沿用 com.mysql:mysql-connector-j" }
+        "2.7": {
+          "status": "ok",
+          "detail": "2.7.18 托管 8.0.33（旧坐标 mysql:mysql-connector-java 已弃用）"
+        },
+        "3.0-3.1": {
+          "status": "ok",
+          "detail": "3.1.12 托管 8.0.33"
+        },
+        "3.2-3.3": {
+          "status": "ok",
+          "detail": "3.3.13 托管 8.3.0，无需手写版本号"
+        },
+        "3.4-3.5": {
+          "status": "ok",
+          "detail": "3.5.16 托管 9.7.0，驱动类名与 JDBC URL 参数不变"
+        },
+        "4.x": {
+          "status": "ok",
+          "detail": "4.2.0 托管 26.10.0，沿用 com.mysql:mysql-connector-j"
+        }
       }
     },
     {
@@ -108,15 +253,37 @@
       "name": "Lombok",
       "homepage": "https://projectlombok.org",
       "sources": [
-        { "label": "Changelog", "url": "https://projectlombok.org/changelog", "checkedAt": "2026-11-18" },
-        { "label": "Boot Dependency Versions", "url": "https://docs.spring.io/spring-boot/appendix/dependency-versions/coordinates.html", "checkedAt": "2026-11-18" }
+        { "label": "Changelog", "url": "https://projectlombok.org/changelog", "checkedAt": "2026-12-07" },
+        {
+          "label": "Boot 4.2 Dependency Versions",
+          "url": "https://docs.spring.io/spring-boot/4.2/appendix/dependency-versions/coordinates.html",
+          "checkedAt": "2026-12-07"
+        }
+      ],
+      "deps": [
+        { "groupId": "org.projectlombok", "artifactId": "lombok", "managed": true, "optional": true }
       ],
       "cells": {
-        "2.7": { "status": "ok", "detail": "2.7.18 托管 1.18.30（支持 JDK 21）；更早的 2.7.x 托管 1.18.24，JDK 21 需手动升" },
-        "3.0-3.1": { "status": "ok", "detail": "3.1.12 托管 1.18.32（支持 JDK 21）；3.0.x 版本更早，JDK 21 需手动升" },
-        "3.2-3.3": { "status": "ok", "detail": "3.3.13 托管 1.18.38，覆盖 JDK 21–24" },
-        "3.4-3.5": { "status": "ok", "detail": "3.5.16 托管 1.18.46，覆盖 JDK 17–25" },
-        "4.x": { "status": "ok", "detail": "4.1.2 托管 1.18.48，覆盖 JDK 17+" }
+        "2.7": {
+          "status": "ok",
+          "detail": "2.7.18 托管 1.18.30（支持 JDK 21）；更早的 2.7.x 托管 1.18.24，JDK 21 需手动升"
+        },
+        "3.0-3.1": {
+          "status": "ok",
+          "detail": "3.1.12 托管 1.18.32（支持 JDK 21）；3.0.x 更早，JDK 21 需手动升"
+        },
+        "3.2-3.3": {
+          "status": "ok",
+          "detail": "3.3.13 托管 1.18.38，覆盖 JDK 21–24"
+        },
+        "3.4-3.5": {
+          "status": "ok",
+          "detail": "3.5.16 托管 1.18.46，覆盖 JDK 17–25"
+        },
+        "4.x": {
+          "status": "ok",
+          "detail": "4.2.0 托管 1.18.48，覆盖 JDK 17+"
+        }
       }
     }
   ],
@@ -140,22 +307,40 @@
       "detail": "Boot 4 基于 Jackson 3，命名空间从 com.fasterxml.jackson 改为 tools.jackson；依赖 Jackson 2 的库（如 jjwt-jackson）需确认有原生支持，否则换等价实现。"
     },
     {
+      "title": "springdoc 2.x → 3.x（Boot 4 专属）",
+      "level": "high",
+      "appliesTo": ["4.x"],
+      "detail": "Boot 4 需 springdoc 3.x（starter-webmvc-ui 3.2.x）；2.x 线面向 Boot 3，混用会在启动时失败。"
+    },
+    {
       "title": "Spring Security 5 → 6",
       "level": "medium",
       "appliesTo": ["3.0-3.1", "3.2-3.3", "3.4-3.5", "4.x"],
       "detail": "Boot 3 自带 Spring Security 6：WebSecurityConfigurerAdapter 已移除，antMatchers 改为 requestMatchers，配置改为组件式。"
     },
     {
-      "title": "MyBatis-Plus 换 starter 坐标",
+      "title": "MyBatis-Plus 按 Boot 大版本换 starter",
       "level": "medium",
-      "appliesTo": ["3.0-3.1", "3.2-3.3", "3.4-3.5"],
-      "detail": "mybatis-plus-boot-starter（javax）→ mybatis-plus-spring-boot3-starter（jakarta）；Boot 3.4 起建议 MyBatis-Plus 3.5.9+。"
+      "appliesTo": ["3.0-3.1", "3.2-3.3", "3.4-3.5", "4.x"],
+      "detail": "Boot 3 用 mybatis-plus-spring-boot3-starter；Boot 4 用 mybatis-plus-spring-boot4-starter（3.5.13+）；javax 版 boot-starter 只用于 2.7。"
+    },
+    {
+      "title": "Lombok 需跟随 JDK 升级",
+      "level": "medium",
+      "appliesTo": ["3.0-3.1", "3.2-3.3", "3.4-3.5", "4.x"],
+      "detail": "Boot 3.0/3.1 早期托管的 Lombok 不支持 JDK 21+，需手动升到 1.18.30+；Boot 3.2 起托管版本覆盖 21–24。"
     },
     {
       "title": "2.7 是 javax 版本线，升级需整体规划",
       "level": "medium",
       "appliesTo": ["2.7"],
       "detail": "2.7 是最后一条 javax 版本线且已停止开源支持；将来升 Boot 3 时 javax→jakarta、JDK 17 与 starter 替换要一起做，别单点升级。"
+    },
+    {
+      "title": "JDK 25 只在 3.5+/4.x 获得官方支持",
+      "level": "medium",
+      "appliesTo": ["2.7", "3.0-3.1", "3.2-3.3", "3.4-3.5"],
+      "detail": "2.7 与 3.1 上限 Java 21，3.3 上限 23；3.4 上限 24，只有 3.5.16+ 与 4.2 支持 Java 25。选 25 前先确认补丁版本。"
     },
     {
       "title": "Connector/J 坐标迁移",
