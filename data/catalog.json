@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-22T02:37:55.117Z",
+  "updatedAt": "2026-12-11T11:46:41.620Z",
   "sources": {
     "endoflife": "ok",
     "npm": "ok",
@@ -11,12 +11,12 @@
       "name": "Node.js",
       "group": "runtime",
       "homepage": "https://nodejs.org",
-      "latest": "26.13.1",
-      "latestLts": "26.13.1",
+      "latest": "26.15.0",
+      "latestLts": "26.15.0",
       "cycles": [
         {
           "cycle": "26",
-          "latest": "26.13.1",
+          "latest": "26.15.0",
           "releaseDate": "2026-05-05",
           "eol": "2029-04-30",
           "support": "2027-10-27",
@@ -32,7 +32,7 @@
         },
         {
           "cycle": "24",
-          "latest": "24.22.3",
+          "latest": "24.24.0",
           "releaseDate": "2025-05-06",
           "eol": "2028-04-30",
           "support": "2026-10-20",
@@ -48,7 +48,7 @@
         },
         {
           "cycle": "22",
-          "latest": "22.23.5",
+          "latest": "22.24.0",
           "releaseDate": "2024-04-24",
           "eol": "2027-04-30",
           "support": "2025-10-21",
@@ -254,7 +254,7 @@
           "cycle": "25",
           "latest": "25.0.5.1+2",
           "releaseDate": "2025-09-22",
-          "eol": "2031-09-30",
+          "eol": "2033-09-30",
           "support": null,
           "lts": true
         },
@@ -286,7 +286,7 @@
           "cycle": "21",
           "latest": "21.0.13.1+2",
           "releaseDate": "2023-10-10",
-          "eol": "2029-12-31",
+          "eol": "2031-09-30",
           "support": null,
           "lts": true
         },
@@ -318,7 +318,7 @@
           "cycle": "17",
           "latest": "17.0.21.1+2",
           "releaseDate": "2021-09-22",
-          "eol": "2027-10-31",
+          "eol": "2029-01-31",
           "support": null,
           "lts": true
         },
@@ -334,7 +334,7 @@
           "cycle": "11",
           "latest": "11.0.33.1+1",
           "releaseDate": "2021-08-01",
-          "eol": "2027-10-31",
+          "eol": "2032-01-31",
           "support": null,
           "lts": true
         },
@@ -342,7 +342,7 @@
           "cycle": "8",
           "latest": "8u514-b01",
           "releaseDate": "2021-07-29",
-          "eol": "2030-12-31",
+          "eol": "2032-12-31",
           "support": null,
           "lts": true
         }
@@ -355,12 +355,12 @@
       "name": "Apache Tomcat",
       "group": "runtime",
       "homepage": "https://tomcat.apache.org",
-      "latest": "11.0.29",
+      "latest": "11.0.30",
       "latestLts": null,
       "cycles": [
         {
           "cycle": "11.0",
-          "latest": "11.0.29",
+          "latest": "11.0.30",
           "releaseDate": "2024-10-03",
           "eol": false,
           "support": null,
@@ -368,7 +368,7 @@
         },
         {
           "cycle": "10.1",
-          "latest": "10.1.62",
+          "latest": "10.1.63",
           "releaseDate": "2022-09-23",
           "eol": false,
           "support": null,
@@ -384,7 +384,7 @@
         },
         {
           "cycle": "9.0",
-          "latest": "9.0.124",
+          "latest": "9.0.125",
           "releaseDate": "2017-09-27",
           "eol": "2027-03-31",
           "support": null,
@@ -429,6 +429,14 @@
           "eol": "2012-09-30",
           "support": null,
           "lts": null
+        },
+        {
+          "cycle": "4",
+          "latest": "4.1.40",
+          "releaseDate": "2001-09-18",
+          "eol": "2009-06-25",
+          "support": null,
+          "lts": null
         }
       ],
       "versions": [],
@@ -448,7 +456,7 @@
         {
           "cycle": "4.2",
           "latest": "4.2.0",
-          "releaseDate": "2026-11-20",
+          "releaseDate": "2026-11-30",
           "eol": "2027-12-31",
           "support": null,
           "lts": null
@@ -607,7 +615,7 @@
         {
           "cycle": "7.1",
           "latest": "7.1.0",
-          "releaseDate": "2026-11-20",
+          "releaseDate": "2026-11-30",
           "eol": "2027-12-31",
           "support": null,
           "lts": null
@@ -704,12 +712,12 @@
       "name": "Vue",
       "group": "framework",
       "homepage": "https://vuejs.org",
-      "latest": "3.5.46",
+      "latest": "3.5.47",
       "latestLts": null,
       "cycles": [
         {
           "cycle": "3.5",
-          "latest": "3.5.46",
+          "latest": "3.5.47",
           "releaseDate": "2024-09-03",
           "eol": false,
           "support": true,
@@ -829,6 +837,7 @@
         }
       ],
       "versions": [
+        "3.5.47",
         "3.5.46",
         "3.5.45",
         "3.5.44",
@@ -1182,10 +1191,12 @@
       "name": "Astro",
       "group": "framework",
       "homepage": "https://astro.build",
-      "latest": "7.4.13",
+      "latest": "7.5.0",
       "latestLts": null,
       "cycles": [],
       "versions": [
+        "7.5.0",
+        "7.4.14",
         "7.4.13",
         "7.4.12",
         "7.4.11",
@@ -2527,10 +2538,13 @@
       "name": "Vite",
       "group": "frontend",
       "homepage": "https://vite.dev",
-      "latest": "8.3.8",
+      "latest": "8.4.2",
       "latestLts": null,
       "cycles": [],
       "versions": [
+        "8.4.2",
+        "8.4.1",
+        "8.4.0",
         "8.3.8",
         "8.3.7",
         "8.3.6",
@@ -3185,44 +3199,52 @@
       "name": "Redis",
       "group": "data",
       "homepage": "https://redis.io",
-      "latest": "8.10.3",
+      "latest": "8.12.2",
       "latestLts": null,
       "cycles": [
         {
-          "cycle": "8.10",
-          "latest": "8.10.3",
-          "releaseDate": "2026-07-29",
+          "cycle": "8.12",
+          "latest": "8.12.2",
+          "releaseDate": "2026-11-22",
           "eol": false,
           "support": true,
           "lts": null
         },
         {
-          "cycle": "8.8",
-          "latest": "8.8.4",
-          "releaseDate": "2026-05-25",
+          "cycle": "8.10",
+          "latest": "8.10.5",
+          "releaseDate": "2026-07-29",
           "eol": false,
+          "support": "2026-11-22",
+          "lts": null
+        },
+        {
+          "cycle": "8.8",
+          "latest": "8.8.6",
+          "releaseDate": "2026-05-25",
+          "eol": "2027-01-29",
           "support": "2026-07-29",
           "lts": null
         },
         {
           "cycle": "8.6",
-          "latest": "8.6.8",
+          "latest": "8.6.10",
           "releaseDate": "2026-02-11",
-          "eol": false,
+          "eol": "2026-11-25",
           "support": "2026-05-25",
           "lts": null
         },
         {
           "cycle": "8.4",
-          "latest": "8.4.8",
+          "latest": "8.4.10",
           "releaseDate": "2025-11-18",
-          "eol": false,
+          "eol": "2026-08-10",
           "support": "2026-02-11",
           "lts": null
         },
         {
           "cycle": "8.2",
-          "latest": "8.2.11",
+          "latest": "8.2.13",
           "releaseDate": "2025-08-04",
           "eol": "2030-09-01",
           "support": "2025-11-18",
@@ -3293,7 +3315,7 @@
       "name": "MyBatis-Plus",
       "group": "data",
       "homepage": "https://baomidou.com",
-      "latest": "3.5.18.1",
+      "latest": "3.5.19",
       "latestLts": null,
       "cycles": [],
       "versions": [],
@@ -3321,12 +3343,12 @@
       "name": "Apache Maven",
       "group": "tool",
       "homepage": "https://maven.apache.org",
-      "latest": "3.10.1",
+      "latest": "3.10.3",
       "latestLts": null,
       "cycles": [
         {
           "cycle": "3.10",
-          "latest": "3.10.1",
+          "latest": "3.10.3",
           "releaseDate": "2026-09-27",
           "eol": false,
           "support": null,
