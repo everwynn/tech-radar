@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T10:11:28.828Z",
+  "updatedAt": "2026-12-15T16:13:14.491Z",
   "sources": {
     "endoflife": "ok",
     "npm": "ok",
@@ -2539,10 +2539,11 @@
       "name": "Vite",
       "group": "frontend",
       "homepage": "https://vite.dev",
-      "latest": "8.4.3",
+      "latest": "8.4.4",
       "latestLts": null,
       "cycles": [],
       "versions": [
+        "8.4.4",
         "8.4.3",
         "8.4.2",
         "8.4.1",
