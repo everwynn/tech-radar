@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T16:13:14.491Z",
+  "updatedAt": "2026-12-16T09:57:12.384Z",
   "sources": {
     "endoflife": "ok",
     "npm": "ok",
@@ -1191,10 +1191,11 @@
       "name": "Astro",
       "group": "framework",
       "homepage": "https://astro.build",
-      "latest": "7.5.1",
+      "latest": "7.5.2",
       "latestLts": null,
       "cycles": [],
       "versions": [
+        "7.5.2",
         "7.5.1",
         "7.5.0",
         "7.4.14",
