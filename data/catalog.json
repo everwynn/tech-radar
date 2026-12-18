@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T09:57:12.384Z",
+  "updatedAt": "2026-12-18T01:43:18.389Z",
   "sources": {
     "endoflife": "ok",
     "npm": "ok",
@@ -11,12 +11,12 @@
       "name": "Node.js",
       "group": "runtime",
       "homepage": "https://nodejs.org",
-      "latest": "26.15.0",
-      "latestLts": "26.15.0",
+      "latest": "26.15.1",
+      "latestLts": "26.15.1",
       "cycles": [
         {
           "cycle": "26",
-          "latest": "26.15.0",
+          "latest": "26.15.1",
           "releaseDate": "2026-05-05",
           "eol": "2029-04-30",
           "support": "2027-10-27",
@@ -450,12 +450,12 @@
       "name": "Spring Boot",
       "group": "framework",
       "homepage": "https://spring.io/projects/spring-boot",
-      "latest": "4.2.0",
+      "latest": "4.2.1",
       "latestLts": null,
       "cycles": [
         {
           "cycle": "4.2",
-          "latest": "4.2.0",
+          "latest": "4.2.1",
           "releaseDate": "2026-11-30",
           "eol": "2027-12-31",
           "support": null,
@@ -463,7 +463,7 @@
         },
         {
           "cycle": "4.1",
-          "latest": "4.1.3",
+          "latest": "4.1.4",
           "releaseDate": "2026-06-30",
           "eol": "2027-07-31",
           "support": null,
@@ -471,7 +471,7 @@
         },
         {
           "cycle": "4.0",
-          "latest": "4.0.10",
+          "latest": "4.0.11",
           "releaseDate": "2025-11-30",
           "eol": "2026-12-31",
           "support": null,
@@ -609,12 +609,12 @@
       "name": "Spring Framework",
       "group": "framework",
       "homepage": "https://spring.io/projects/spring-framework",
-      "latest": "7.1.0",
+      "latest": "7.1.1",
       "latestLts": "5.3.39",
       "cycles": [
         {
           "cycle": "7.1",
-          "latest": "7.1.0",
+          "latest": "7.1.1",
           "releaseDate": "2026-11-30",
           "eol": "2027-12-31",
           "support": null,
@@ -622,7 +622,7 @@
         },
         {
           "cycle": "7.0",
-          "latest": "7.0.11",
+          "latest": "7.0.12",
           "releaseDate": "2025-11-30",
           "eol": "2027-07-31",
           "support": null,
@@ -2359,10 +2359,11 @@
       "name": "TypeScript",
       "group": "frontend",
       "homepage": "https://www.typescriptlang.org",
-      "latest": "7.0.2",
+      "latest": "7.1.2",
       "latestLts": null,
       "cycles": [],
       "versions": [
+        "7.1.2",
         "7.0.2",
         "6.0.3",
         "6.0.2",
