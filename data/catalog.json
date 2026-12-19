@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T01:43:18.389Z",
+  "updatedAt": "2026-12-19T01:38:51.475Z",
   "sources": {
     "endoflife": "ok",
     "npm": "ok",
@@ -712,12 +712,12 @@
       "name": "Vue",
       "group": "framework",
       "homepage": "https://vuejs.org",
-      "latest": "3.5.47",
+      "latest": "3.5.48",
       "latestLts": null,
       "cycles": [
         {
           "cycle": "3.5",
-          "latest": "3.5.47",
+          "latest": "3.5.48",
           "releaseDate": "2024-09-03",
           "eol": false,
           "support": true,
@@ -837,6 +837,7 @@
         }
       ],
       "versions": [
+        "3.5.48",
         "3.5.47",
         "3.5.46",
         "3.5.45",
